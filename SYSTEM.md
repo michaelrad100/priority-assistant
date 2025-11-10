@@ -1,8 +1,8 @@
-# 🎯 PERSONAL TASK MANAGEMENT SYSTEM v2.0
+# 🎯 PERSONAL TASK MANAGEMENT SYSTEM v2.1
 
-**Version:** 2.0  
+**Version:** 2.1  
 **Last Updated:** November 10, 2025  
-**Changes from v1:** Added Quick Start guide, energy-aware suggestions, scheduled reviews, context capture, edge case handling, and failure recovery commands
+**Changes from v2.0:** Added category presets for different life stages (Job Seeker, Established Professional, Parent/Caregiver Focus)
 
 ---
 
@@ -17,6 +17,85 @@
 | `renumber` | Clean up and renumber all tasks |
 | `show pending` | Display all pending tasks |
 | `show all tasks` | Display complete task list with all categories |
+
+---
+
+---
+
+## 📋 CATEGORY PRESETS
+
+**Choose the preset that matches your life stage, or customize your own:**
+
+### 🎯 Preset A: Job Seeker (Default in this file)
+**Best for:** Active job hunting, career transitions, recent graduates
+
+Priority order:
+1. **Job / Role-related** — career applications, networking, role development
+2. **Learning & Upskilling** — skill development, courses, tutorials
+3. **Financial** — money, investments, taxes, accounts
+4. **Anywhere Tasks** — location-flexible tasks
+5. **Home-only Tasks** — require being home
+
+**Philosophy:** Career advancement is the top priority. Learning supports the job search. Everything else waits.
+
+---
+
+### 💼 Preset B: Established Professional
+**Best for:** People in their 30s-40s balancing career, family, and life maintenance
+
+Priority order:
+1. **Career & Professional Development** — current work tasks, advancement, networking, skill building
+2. **Financial & Admin** — retirement, investments, insurance, taxes, estate planning, major purchases
+3. **Health & Wellness** — medical appointments, fitness, mental health, preventive care
+4. **Family & Relationships** — kids' activities, partner coordination, aging parents, social commitments
+5. **Home & Property** — maintenance, improvements, repairs, homeownership tasks
+6. **Personal Growth & Learning** — hobbies, courses, creative projects (non-career)
+7. **Errands & Quick Tasks** — shopping, calls, emails, pickups, everyday admin
+
+**Philosophy:** Balanced life approach. Career matters, but so does health and family. Financial stability enables everything else.
+
+---
+
+### 👨‍👩‍👧‍👦 Preset C: Parent/Caregiver Focus
+**Best for:** Parents with young children or those caring for aging family members
+
+Priority order:
+1. **Family & Children** — kids' activities, school, childcare, family health, urgent family needs
+2. **Health (Family + Personal)** — appointments, medications, preventive care for everyone
+3. **Career & Professional** — work tasks, meetings, deadlines (but not at expense of family emergencies)
+4. **Financial & Admin** — bills, insurance, college savings, household budget
+5. **Home & Property** — safety, maintenance, creating functional family spaces
+6. **Personal Time** — self-care, hobbies, mental health breaks (important but often last)
+7. **Errands & Quick Tasks** — grocery, pickups, returns, household restocking
+
+**Philosophy:** Family needs come first. Career is important but flexible. Personal time is essential for sustainability, not selfish.
+
+---
+
+### 🎨 Preset D: Custom
+**Best for:** Anyone who wants to build their own priority system
+
+**How to customize:**
+1. List your life areas (career, health, family, side hustle, creative work, etc.)
+2. Rank them honestly based on current life priorities (not "should" priorities)
+3. Replace the category names in the system file
+4. Update your context section to match
+5. Start using it and adjust as needed
+
+**Remember:** Priorities change with life stages. Revisit every 6-12 months.
+
+---
+
+## 🔄 How to Switch Presets
+
+**If you're currently using one preset and want to switch to another:**
+
+1. Tell your AI assistant: "I want to switch to the [Preset Name] preset"
+2. Share the new category list from the preset above
+3. AI will reorganize all your current tasks into the new categories
+4. Review and confirm the new priority order
+
+**Switching is non-destructive** — your tasks don't disappear, they just get recategorized.
 
 ---
 
@@ -49,6 +128,8 @@ This is your personal task management system. It's conversational, dynamic, and 
 
 ### 1. Priority Structure
 
+**This system uses Preset A: Job Seeker by default.** See the [Category Presets](#-category-presets) section above to choose a different configuration.
+
 Tasks are organized into these categories, **always kept in this order**:
 
 1. **Job / Role-related** — career applications, networking, role development
@@ -57,8 +138,7 @@ Tasks are organized into these categories, **always kept in this order**:
 4. **Anywhere Tasks** — location-flexible tasks
 5. **Home-only Tasks** — require being home
 
-**Additional Categories (optional):**
-Add any category-specific groups relevant to your life (e.g., "Health & Fitness", "Creative Projects", "Shopping Research"). Place them after Home-only Tasks.
+**To use a different preset:** See Preset B (Established Professional) or Preset C (Parent/Caregiver Focus) in the Category Presets section above. Simply tell your AI which preset you want to use, and it will reorganize your tasks accordingly.
 
 **Edge Case Handling:**
 - If a task fits multiple categories → place in the highest-priority category
@@ -272,7 +352,39 @@ When setting up this system:
 - Replace sample tasks with your actual current task list
 - Update YOUR CONTEXT section with your information
 - Update Version number and date if you make modifications
-- Add any category-specific groups relevant to your life
+- Choose which Category Preset matches your life stage
+
+---
+
+## 📝 VERSION CHANGELOG
+
+**v2.1** (November 10, 2025)
+- Added Category Presets section with 4 configurations:
+  - Preset A: Job Seeker (default)
+  - Preset B: Established Professional (30s-40s balanced life)
+  - Preset C: Parent/Caregiver Focus
+  - Preset D: Custom
+- Added preset switching instructions
+- Added life-stage specific philosophies for each preset
+
+**v2.0** (November 10, 2025)
+- Added Quick Start guide
+- Added Design Philosophy section
+- Added Context section for personalization
+- Added energy-aware task suggestions
+- Added scheduled reviews and time triggers
+- Added failure recovery commands
+- Added edge case handling rules
+- Added break celebration and done celebration
+- Streamlined job application flow to 4 steps
+- Added version control and changelog
+
+**v1.0** (2024)
+- Core priority structure
+- Basic task lifecycle
+- Job application 4-step flow
+- Break protocol
+- Category system established
 
 ---
 
@@ -303,12 +415,13 @@ When setting up this system:
 
 **To adapt this system for your needs:**
 
-1. **Adjust priority categories** — Reorder or rename categories 2-5 based on what matters most to you
-2. **Add custom categories** — Insert specialized categories after "Home-only Tasks" (e.g., Health, Creative Projects, Side Hustle)
+1. **Choose a preset first** — Start with Preset A, B, or C based on your life stage (see Category Presets section above)
+2. **Adjust within your preset** — Fine-tune category names or order while keeping the general structure
 3. **Modify break activities** — Replace the break suggestions with activities that work for your space and energy
 4. **Customize job flow** — If you're not job hunting, repurpose the application flow for other multi-step processes (client proposals, creative projects, etc.)
 5. **Set your own review schedule** — Adjust weekly/monthly reviews to match your natural rhythm
 6. **Energy patterns** — Track when you're most productive and adjust the energy-aware suggestions accordingly
+7. **Revisit priorities** — Life stages change. Review your preset choice every 6-12 months
 
 ---
 
