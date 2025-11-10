@@ -29,7 +29,7 @@ That's it. Your AI now manages your task list.
 ### 📋 Multiple Life-Stage Presets
 Choose from 4 ready-made category configurations:
 - **Job Seeker**: Optimized for active job hunting
-- **Established Professional**: Balanced for career + family + life (30s-40s)
+- **Established Professional**: Balanced for career + family + life
 - **Parent/Caregiver**: Family-first prioritization
 - **Custom**: Build your own from scratch
 
