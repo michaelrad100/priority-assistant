@@ -26,13 +26,15 @@ That's it. Your AI now manages your task list.
 
 ## ✨ Key Features
 
+### 📋 Multiple Life-Stage Presets
+Choose from 4 ready-made category configurations:
+- **Job Seeker**: Optimized for active job hunting
+- **Established Professional**: Balanced for career + family + life (30s-40s)
+- **Parent/Caregiver**: Family-first prioritization
+- **Custom**: Build your own from scratch
+
 ### 🔢 Smart Priority System
-Tasks are automatically organized by category:
-1. **Job/Career** (always top priority)
-2. **Learning & Skills**
-3. **Financial**
-4. **Anywhere Tasks**
-5. **Home Tasks**
+Tasks are automatically organized by your chosen preset. Each preset has been designed for a specific life stage and balances different priorities accordingly.
 
 ### 🧠 Energy-Aware Suggestions
 The system suggests tasks based on time of day:
@@ -108,10 +110,32 @@ Not job hunting? Repurpose the 4-step flow for client proposals, creative projec
 
 ## 🤔 Who Is This For?
 
-- **Job seekers** who need to stay organized during their search
-- **Freelancers** juggling multiple projects and admin tasks
-- **Students** balancing coursework, applications, and life
-- **Anyone** who wants a conversational task manager without another app
+- **Job seekers** who need to stay organized during their search (→ Use Preset A)
+- **Professionals in their 30s-40s** juggling career, family, and life (→ Use Preset B)
+- **Parents and caregivers** balancing family needs with everything else (→ Use Preset C)
+- **Anyone** who wants a conversational task manager without another app (→ Customize Preset D)
+
+## 📋 Which Preset Should I Use?
+
+**Choose Preset A (Job Seeker)** if:
+- You're actively job hunting or in career transition
+- Landing a new role is your #1 priority right now
+- You're willing to deprioritize other life areas temporarily
+
+**Choose Preset B (Established Professional)** if:
+- You're in your 30s-40s with a stable career
+- You're balancing work, health, family, and home ownership
+- You want a sustainable, well-rounded approach to tasks
+
+**Choose Preset C (Parent/Caregiver)** if:
+- You have young children or are caring for aging parents
+- Family needs often override other priorities
+- You need a system that puts caregiving first
+
+**Choose Preset D (Custom)** if:
+- None of the above fit your situation
+- You have unique priorities (entrepreneur, student, creative, etc.)
+- You want full control over your category structure
 
 ## 🚀 Advanced Usage
 
@@ -148,6 +172,12 @@ This is a living system! If you:
 ...please open an issue or PR. Let's make this better together.
 
 ## 📝 Version History
+
+**v2.1** (November 2025)
+- Added 4 category presets for different life stages
+- Job Seeker, Established Professional, Parent/Caregiver, Custom
+- Preset switching instructions
+- Life-stage specific philosophies
 
 **v2.0** (November 2025)
 - Energy-aware suggestions
